@@ -17,7 +17,7 @@ const unsigned char* const BatmanGIF_frames[BATMANGIF_FRAME_COUNT] = {
 void setup() {
   tft.init();
   tft.setRotation(2); // Landscape 320x240 (use 3 if upside down)
-  tft.fillScreen(TFT_BLACK);
+  tft.fillScreen(TFT_BLACK); // fills the backscren of the tft display with the black color
 
   // Swap byte order so 16-bit RGB565 colors render accurately
   tft.setSwapBytes(true);
@@ -31,7 +31,7 @@ void loop() {
       0, 
       BATMANGIF_WIDTH, 
       BATMANGIF_HEIGHT, 
-      (const uint16_t*)BatmanGIF_frames[i]
+      (const uint16_t*)BatmanGIF_frames[i] // calling the bitman form the C-header file 
     );
     tft.endWrite();
     

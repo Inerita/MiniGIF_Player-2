@@ -7,7 +7,7 @@
 #ifndef BATMANGIF_H
 #define BATMANGIF_H
 
-#include <pgmspace.h> // Arduino AVR Flash memory support
+#include <avr/pgmspace.h> // Arduino AVR Flash memory support
 
 #define BATMANGIF_WIDTH  320
 #define BATMANGIF_HEIGHT 240
