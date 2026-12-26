@@ -5,7 +5,7 @@
 
 TFT_eSPI tft = TFT_eSPI();
 
-// Array of pointers to each of your 15 frames
+// Array of pointers to each of your 15 frames, make sure to copy this array formt he header file so that it wont create two object callout in the code.
 const unsigned char* const BatmanGIF_frames[BATMANGIF_FRAME_COUNT] = {
   BatmanGIF_frame_0,  BatmanGIF_frame_1,  BatmanGIF_frame_2,
   BatmanGIF_frame_3,  BatmanGIF_frame_4,  BatmanGIF_frame_5,
